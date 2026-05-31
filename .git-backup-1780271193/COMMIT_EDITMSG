@@ -1,0 +1,5 @@
+feat: initial commit - NovaRead platform structure
+- Setup monorepo com frontend (Next.js) e backend (NestJS)
+- Docker Compose com PostgreSQL e Redis
+- Schema Prisma inicial
+- Configuração básica de TypeScript e Tailwind

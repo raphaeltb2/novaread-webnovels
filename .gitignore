@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+*.log
+.env
+.env.local
+.prisma/client/*
+!.prisma/client/index.d.ts
+.vscode/
+.DS_Store
